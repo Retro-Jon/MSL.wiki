@@ -30,12 +30,8 @@ Comparison operators take a list of values and perform the given test on each va
 
 ## Available Comparisons
 1. `==` Equal
-> `[1 1 1] == println` will print `true`
-
-> `[1 2 3] == println` will print `false`
 2. `!=` Not Equal
 3. `>` Greater Than
 4. `>=` Greater Than or Equal
 5. `<` Less Than
 6. `<=` Less Than or Equal
-
