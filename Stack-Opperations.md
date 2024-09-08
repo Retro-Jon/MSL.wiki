@@ -1,0 +1,8 @@
+* `print-stack` will list the number of items on the stack and print them with their indexes.
+* `drop` will pop the top item from the stack.
+* `drop-list` will pop the entire top list from the stack.
+* `at` will push a list containing the stack index of the data following the given tag.
+* `get` will push a list containing the value at the given index.
+* `get-list` will push a copy of the list starting at the given index.
+* `merge` will concatenate the top two lists on the stack.
+* `merge-x` will take a list containing a single integer value, then concatenate that many lists on the top of the stack.
