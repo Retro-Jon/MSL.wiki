@@ -11,3 +11,4 @@
 * `dup` will push a copy of the top item onto the stack.
 * `dup-x` will take a list containing a single integer value, then duplicate the top item that many times.
 * `dup-list` will push a copy of the top list on the stack, maintaining the order of the items in the new list.
+* `len` will push a list containing the number of items in the top list on the stack.
